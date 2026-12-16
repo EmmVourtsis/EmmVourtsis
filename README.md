@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently studying and learning C<br><br><br><br><br><br><br>
+🌱 I’m currently trying to figure out what this black box can do<br><br><br><br><br><br><br>
 
 
 ## 🌐 Socials:
