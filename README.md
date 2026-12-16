@@ -1,6 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently trying to figure out what this black box can do<br><br><br><br><br><br><br>
-
+🌱 I’m currently trying to figure out what my PC can actually do.<br><br><br><br><br><br><br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vourtsiss) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/εμμανουήλ-βούρτσης-b82a03454) 
